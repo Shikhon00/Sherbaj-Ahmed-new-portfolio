@@ -149,7 +149,8 @@ export const projects: Project[] = [
     name: "FitFuel",
     tagline: "Food Ordering System",
     stack: ["React.js", "Node.js", "Express.js", "MongoDB", "Vercel"],
-    github: "https://github.com/Shikhon00",
+    github: "https://github.com/Shikhon00/FoodOrderingSystem.git",
+    live: "https://food-ordering-system-virid-nine.vercel.app/",
     summary:
       "A full-stack food ordering web application with authentication, payments, and order management built from scratch.",
     features: [
@@ -171,7 +172,8 @@ export const projects: Project[] = [
     name: "ShipNow",
     tagline: "Next.js Logistics & Analytics Dashboard",
     stack: ["Next.js (App Router)", "TypeScript", "Tailwind CSS", "Recharts", "TanStack Table"],
-    github: "https://github.com/Shikhon00",
+    github: "https://github.com/Shikhon00/SHIP_NOW_PROJECT.git",
+    live: "https://ship-now-project-livid.vercel.app/",
     summary:
       "A responsive logistics dashboard with a reusable design system, real-time analytics, and paginated data tables.",
     features: [
@@ -191,7 +193,8 @@ export const projects: Project[] = [
     name: "Recipe Finder",
     tagline: "🍱 Recipe Discovery App",
     stack: ["React.js", "JavaScript", "REST API", "CSS3"],
-    github: "https://github.com/Shikhon00",
+    github: "https://github.com/Shikhon00/Recipe-Finder-API-project.git",
+    live: "https://shikhon00.github.io/Recipe-Finder-API-project/",
     summary:
       "A recipe finder web application with search functionality and trending food categories for discovering meals easily.",
     features: ["Recipe Search", "Categories", "Food Cards", "Clean Navigation"],
