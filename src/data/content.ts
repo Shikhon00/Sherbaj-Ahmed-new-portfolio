@@ -73,7 +73,6 @@ export const techCategories: SkillCategory[] = [
       { name: "Clean Architecture", icon: "fa-solid fa-layer-group" },
       { name: "MVC", icon: "fa-solid fa-diagram-project" },
       { name: "RESTful API Design", icon: "fa-solid fa-network-wired" },
-      { name: "MCP Server Fundamentals", icon: "fa-solid fa-plug-circle-bolt" },
     ],
   },
   {
@@ -93,6 +92,8 @@ export const techCategories: SkillCategory[] = [
     items: [
       { name: "React.js", icon: "fa-brands fa-react" },
       { name: "Next.js", icon: "fa-solid fa-bolt" },
+      { name: "HTML", icon: "fa-solid fa-bolt" },
+       { name: "Tailwindcss", icon: "fa-solid fa-bolt" },
     ],
   },
   {
