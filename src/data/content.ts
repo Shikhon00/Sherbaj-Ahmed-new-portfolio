@@ -3,7 +3,6 @@ export const profile = {
   role: "Full-Stack Developer",
   roles: [
     "Full-Stack Developer",
-    "Building with LangChain & MCP",
     "Clean Architecture Advocate",
     "React.js / Next.js Engineer",
   ],
